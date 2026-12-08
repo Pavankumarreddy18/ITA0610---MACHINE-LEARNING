@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CourseAllot — AI-Powered Course Selection &amp; Seat Allotment</title>
+  <meta name="description" content="Automated Course Selection and Seat Allotment powered by a dual Random Forest Classifier.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#home" data-nav="home">
+        <span class="brand-mark" aria-hidden="true">CA</span>
+        <span class="brand-text">
+          <strong>CourseAllot</strong>
+          <small>AI Course Selection &amp; Allotment</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nv" aria-label="Primary navigation"></nav>
+    </div>
+  </header>
+
+  <main class="container main-shell">
+    <div id="ms" aria-live="polite"></div>
+    <div id="app"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="disclaimer">
+        <strong>Decision-Support Notice:</strong> Predictions are AI-generated decision-support results and do not replace official admission decisions.
+      </p>
+      <p class="footer-meta">CourseAllot &middot; Client-side Random Forest (100 CART trees, group-aware split)</p>
+    </div>
+  </footer>
+
+  <script defer src="js/ml.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/views.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
